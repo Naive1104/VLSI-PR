@@ -35,7 +35,8 @@ begin
 end Behavioral;
 
 
-TESTBENCH
+TESTBENCH:
+
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.STD_LOGIC_ARITH.ALL;
@@ -80,7 +81,8 @@ begin
 end behavior;
 
 
-UCF 
+UCF CODE
+
 NET "a<0>"  LOC= "p57";
 NET "a<1>"  LOC= "p52";
 NET "a<2>"  LOC= "p51";
